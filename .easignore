@@ -1,0 +1,61 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# Local verification output
+dist-native/
+test-results/
+playwright-report/
+
+# Development-only files; keep these locally, not in the cloud build archive.
+artifacts/
+tests/
+playwright.config.ts
+AGENTS.md
+README.md
+assets/*.md
+scripts/render-icons.mjs
+scripts/serve.mjs
+
+# Generated API deployment
+dist-ai/
+deploy.tar.gz
+dist-api-source/

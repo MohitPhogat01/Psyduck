@@ -31,7 +31,9 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.*
+!.env*.example
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +41,20 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local verification output
+artifacts/
+dist-native/
+test-results/
+playwright-report/
+*.apk
+*.aab
+*.ipa
+
+# Internal icon notes
+assets/psyduck-icon.md
+
+# Generated API deployment
+dist-ai/
+deploy.tar.gz
+dist-api-source/
