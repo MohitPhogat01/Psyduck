@@ -31,7 +31,8 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.*
 
 # typescript
 *.tsbuildinfo
@@ -49,7 +50,6 @@ playwright-report/
 artifacts/
 tests/
 playwright.config.ts
-AGENTS.md
 README.md
 assets/*.md
 scripts/render-icons.mjs
@@ -59,3 +59,10 @@ scripts/serve.mjs
 dist-ai/
 deploy.tar.gz
 dist-api-source/
+
+# Local development tools
+/.claude/
+/.codex/
+/.agents/
+/AGENTS.md
+/CLAUDE.md

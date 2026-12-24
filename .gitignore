@@ -58,3 +58,10 @@ assets/psyduck-icon.md
 dist-ai/
 deploy.tar.gz
 dist-api-source/
+
+# Local development tools
+/.claude/
+/.codex/
+/.agents/
+/AGENTS.md
+/CLAUDE.md
